@@ -1,1 +1,212 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NikaaIV</title>
+  <meta name="description" content="Who is NikaaIV?">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "NikaaIV",
+    "url": "https://github.io",
+    "sameAs": [
+      "https://github.com",
+      "https://github.com",
+      "https://youtube.com",
+      "https://tiktok.com",
+      "https://pwn.college",
+      "https://vndb.org"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #111111;
+      --text: #e6e6e6;
+      --muted: #8c8c8c;
+      --border: #262626;
+      --accent: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+      padding: 4rem 1.5rem;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .subtitle {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+
+    ul.list {
+      list-style: none;
+    }
+
+    ul.list li {
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+    }
+
+    ul.list li:last-child {
+      border-bottom: none;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid var(--muted);
+      transition: border-color 0.15s ease;
+    }
+
+    a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    .desc {
+      color: var(--muted);
+      font-size: 0.92rem;
+      text-align: right;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 520px) {
+      ul.list li {
+        flex-direction: column;
+        gap: 0.2rem;
+      }
+      .desc {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>NikaaIV</h1>
+      <!-- MODIFICA QUI: il tuo sottotitolo sintetico -->
+      <p class="subtitle">Developer · Python / Ren'Py · Cybersecurity</p>
+    </header>
+
+    <section id="about">
+      <h2>Chi sono</h2>
+      <!-- MODIFICA QUI: scrivi liberamente quello che vuoi raccontare di te -->
+      <p>
+        Sviluppatore indipendente con focus su programmazione in Python, scripting avanzato e architettura di visual novel su motore Ren'Py.
+      </p>
+      <p>
+        Appassionato di cybersecurity, sistemi Linux e sviluppo di strumenti personalizzati da zero.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Progetti</h2>
+      <ul class="list">
+        <!-- MODIFICA QUI: aggiungi o rimuovi voci copiando un blocco <li> -->
+        <li>
+          <a href="https://github.com">getfun</a>
+          <span class="desc">Repository GitHub</span>
+        </li>
+        <li>
+          <a href="https://vndb.org">MEMENTO MORI</a>
+          <span class="desc">Lead Programmer · Ren'Py</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="links">
+      <h2>Profili</h2>
+      <ul class="list">
+        <!-- L'attributo rel="me" serve ai motori di ricerca per verificare che gli account sono tuoi -->
+        <li>
+          <a href="https://github.com" rel="me">GitHub</a>
+          <span class="desc">@NikaaIV</span>
+        </li>
+        <li>
+          <a href="https://youtube.com" rel="me">YouTube</a>
+          <span class="desc">@NikaaIV</span>
+        </li>
+        <li>
+          <a href="https://tiktok.com" rel="me">TikTok</a>
+          <span class="desc">@nikaaiv</span>
+        </li>
+        <li>
+          <a href="https://pwn.college" rel="me">pwn.college</a>
+          <span class="desc">Cybersecurity</span>
+        </li>
+        <li>
+          <a href="https://vndb.org" rel="me">VNDB</a>
+          <span class="desc">Staff ID s58581</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>NikaaIV</span>
+    </footer>
+  </main>
+</body>
+</html>
